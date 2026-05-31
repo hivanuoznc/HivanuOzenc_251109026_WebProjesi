@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dolu Kadehi Ters Tut - Bilet</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body class="h-body">
+     <nav>
+    <div class="h-li-anasayfa">
+    <ul class="h-ul-anamenu">
+<li class="h-li-anasayfa"><a href="indeks.html"><i class="fa-regular fa-house"></i>Ana Sayfa</a></li>
+<li class="h-li-anasayfa"><a href="giriş.html"><i class="fa-regular fa-message"></i>Giriş Yap/Üye Ol</a></li>
+<li class="h-li-anasayfa"><a href="hakkımızda.html"><i class="fa-solid fa-people-group"></i>Hakkımızda</a></li>
+<li class="h-li-anasayfa"><a href="etkinlik.html"><i class="fa-solid fa-ticket"></i>Etkinlik</a></li>
+<li class="h-li-anasayfa"><a href="albümler.html"><i class="fa-solid fa-compact-disc"></i>Albümler</a></li>
+    </ul>
+    </nav> 
+     </div>
+
+<div class="h-giris-form">
+        <form action="/api/251109026/bilet-satinal" method="POST" onsubmit="alert('Bilet satın alma işleminiz başarıyla gerçekleşmiştir. İyi konserler dileriz!');">
+            <h1 class="h-h1-giris" style="float: none !important; width: 100% !important; text-align: center !important; display: block !important;">Bilet Satın Al</h1>
+            
+            <input type="text" name="h_musteri_ad" class="h-input" placeholder="Ad Soyad" required>
+            <br><br>
+            
+            <label style="color:white; display:block; margin-bottom:5px; font-weight: bold;">Konser Seçiniz:</label>
+            <select name="h_konser_id" class="h-input" style="background:#222; color:white; width: 100%; border: 1px solid #555; padding: 10px;" required>
+                <option value="1">İstanbul Kongre Merkezi</option>
+                <option value="2">Kocaeli Hayal Kahvesi</option>
+                <option value="3">Ankara Atatürk Orman Çiftliği</option>
+                <option value="4">İzmir Arena</option>
+                <option value="5">Antalya Açıkhava Konser Alanı</option>
+                <option value="6">Bursa Jolly Joker</option>
+                <option value="7">Adana Çukurova Üniversitesi Açık Hava Tiyatrosu</option>
+                <option value="8">Denizli Hayal Kahvesi</option>
+            </select>
+            <br><br>
+            
+            <label style="color:white; display:block; margin-bottom:5px; font-weight: bold;">Oturma Alanı Seçiniz:</label>
+            <select name="h_bilet_turu" class="h-input" style="background:#222; color:white; width: 100%; border: 1px solid #555; padding: 10px;" required>
+                <option value="Ön Kısım">Ön Kısım</option>
+                <option value="Arka Kısım">Arka Kısım</option>
+                <option value="VIP Kısım">VIP Kısım</option>
+            </select>
+            <br><br>
+            
+           <label style="color:white; display:block; margin-bottom:5px; font-weight: bold;">Ödeme Yöntemi Seçiniz:</label>
+            <select name="h_odeme_yontemi" class="h-input" style="background:#222; color:white; width: 100%; border: 1px solid #555; padding: 10px;" required>
+                <option value="Kredi Kartı">Kredi / Banka Kartı</option>
+                <option value="Havale/EFT">Havale / EFT</option>
+                <option value="Papara / Tosla">Dijital Cüzdan (Papara / Tosla)</option>
+            </select>
+            <br><br>
+            
+            <input type="submit" value="Satın Alma İşlemini Tamamla" class="h-buton" style="text-align:center; display:inline-block; text-decoration:none; line-height: normal; width: 100%; box-sizing: border-box; cursor: pointer;">
+        </form>
+    </div>
+
+     <footer>
+        <div class="telif-hakki">
+        &copy; 2025 Dolu Kadehi Ters Tut
+    </div>
+
+    <div class="sosyal-ikonlar">
+        <a href="https://www.instagram.com/dolukadehiterstut/?hl=tr"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://open.spotify.com/intl-tr/artist/0PhqM7UAxtvWYi5j4MwxSl"><i class="fa-brands fa-spotify"></i></a>
+        <a href="https://x.com/DoluKadehiTT"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://www.youtube.com/channel/UC5vd0WQuAXAgOcqnucdLB1g"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+     </footer>
+
+</body>
+</html>

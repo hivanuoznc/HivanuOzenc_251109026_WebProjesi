@@ -1,0 +1,230 @@
+.h-ul-anamenu{
+    list-style-type: none;
+    background-color: rgb(216, 25, 25);
+    width: 100%;
+    margin:0%;
+    padding: 0%;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 0px;
+}
+.h-ul-anamenu .h-li-anasayfa a{
+    display: inline-block;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+/*Üstüne Geldiğinde*/
+.h-ul-anamenu .h-li-anasayfa:hover{
+    background-color: rgb(16, 2, 2);
+    transition: 0.5s;
+    padding: 5%;
+}
+.h-ul-anamenu .h-li-anasayfa{
+    padding: 25px;
+}
+.h-p-anasayfa{
+    color: rgb(254, 253, 253);
+    text-align: center;
+    padding-top: 300px;
+    word-spacing: 6px;
+}
+i{
+    padding-right: 8px;
+    margin-right: 5px;
+} 
+.h-p-anamenu{
+    color: rgb(233, 185, 185);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    position: relative;
+    top: 15px;
+    left: 20px;
+}
+.h-body{
+    background-color: rgb(0, 0, 0);
+    margin: 0;
+    padding: 0;
+min-height: 100vh;/*sayfanın yüksekliği en az ekran boyutu kadar olsun diye yazıldı*/
+display: flex;/*içerikleri hizalamak için esnek kutu modeli açıldı*/
+flex-direction: column;
+padding-bottom: 60px;
+}
+.h-giris-form{
+  width: 450px;
+  margin: 50px auto;
+  background-color: rgb(79, 75, 75);
+    padding: 40px;
+    border-radius: 10px;/*kutunun köşelerini yuvarlak yapar*/
+    border-top: 3px solid rgb(216, 25, 25);/*üst kenara çizgi ekler*/
+    box-shadow: 0 0 20px black;/*kutunun gölgesini oluşturur*/
+    overflow: hidden;/* kutunun içeriğini gizler */
+}
+.h-h1-giris{
+    color: rgb(226, 24, 24);
+}
+.h-giris-ul{
+    color: rgb(234, 92, 92);
+    list-style-type: none;/*liste maddelerinin başındaki noktaları kaldırır*/
+    float: right;/*sağa yaslar*/
+    width: 50%;
+    text-align: left;
+    margin-top: 15px;
+    font-size: 13px;
+    color: #e53935;
+    padding-left: 20px;
+    box-sizing: border-box;
+}
+.h-input{
+  width: 100%;
+  background-color: #2b2b2b;
+  color: white;
+  border: 1px solid #343434;
+  padding: 10px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+
+textarea.h-input{
+    resize: none;
+    height: 100px;
+}
+.h-buton{
+    width: 150px;
+    padding: 10px;
+    background-color: rgb(216, 25, 25);
+    color: rgb(54, 52, 52);
+    cursor: pointer;/* fare imlecini butonun üzerine getirdiğinde değiştirir */
+    font-weight: bold;
+    float: left;
+    width: 40%;
+    margin-top: 15px;
+}
+
+footer{
+    background-color: #111;
+    border-top: 1px solid #d32f2f;/*üst kenara çizgi ekler*/
+    padding: 15px 20px;
+    
+    display: flex;/*içerikleri hizalamak için esnek kutu modeli açıldı*/
+    justify-content: flex-end; 
+    align-items: center;
+    
+    position: fixed;   
+    bottom: 0;        
+    left: 0;           
+    width: 100%;       
+    box-sizing: border-box; 
+    z-index: 999;     
+
+}
+.telif-hakki{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #666;
+    font-size: 13px;
+    white-space: nowrap;
+}
+.sosyal-ikonlar a{
+    color: #888;
+    margin-left: 15px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.sosyal-ikonlar a:hover{
+    color: #d32f2f;
+}
+
+.h-hakkimizda-img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    display: block;
+    
+
+}
+.h-hakkimizda-p{
+    color: rgb(204, 44, 44);
+    font-size: 20px;
+    width: 100%;
+    margin: 10px;
+    text-align: center
+    important; display: block;
+}
+.h-hakkimizda-h1{
+    color: rgb(226, 24, 24);
+    margin-left: 200px;
+    padding-bottom: 30px;
+}
+.h-hakkimizda-p2{
+    color: white;
+    font-size: 20px;
+    width: 70%;
+    margin-left: 150px;
+    margin-right: 20px;
+    text-align: justify;/*yazıyı iki yana yaslar*/
+    line-height: 1.6;/*satır yüksekliğini ayarlar*/
+    margin-bottom: 100px;
+}
+.h-hakkimizda-p3{
+    color: rgb(255, 2, 2);
+    margin-left: 10px;
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+.h-hakkimizda-aciklama{
+    display: flex;
+    align-items:start;
+}
+.h-etkinlik-tablo{
+    border-collapse: collapse;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 30px;
+    margin-bottom: 100px;
+}
+.h-etkinlik-h1{
+    color: rgb(226, 24, 24);
+    text-align: center;
+    margin-bottom: 30px;
+}
+.h-etkinlik-tr{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+}
+.h-etkinlik-baslik, .h-etkinlik-veri{
+    border: 3px solid rgb(255, 255, 255);/*hücre kenarlığını ayarlar*/
+    padding: 10px 20px;
+    text-align: center;
+}
+.h-etkinlik-baslik{
+    color: rgb(255, 0, 0);
+    background-color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+.h-etkinlik-tr:nth-child(even){
+    background-color: rgb(79, 75, 75);
+    color: rgb(255, 255, 255);
+}
+.h-konum-a{
+    color: black;
+    text-decoration: none;
+}
+.h-konum-b{
+    color: white;
+    text-decoration: none;
+}
+.h-albümler-p{
+     color: rgb(255, 2, 2);
+    margin-left: 10px;
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+.h-albümler-p2{
+        color: rgb(255, 2, 2);
+    margin-left: 10px;
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
